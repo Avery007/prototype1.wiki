@@ -1,6 +1,7 @@
 Welcome to the prototype1 wiki!
 My purpose is to create an escape game. The players get trapped in the forest. To get out, they need to avoid the dangerous barriers on the way and successfully go through the forest.
 Since this is just a prototype, there are things I haven't set in stone and some errors I need to fix up. For now I just present the basic concept and I might make some modifications later based on my knowledge and requirements of this assignment.
+Use ASDW key to move the figure and QEto rotate!
 
 Design question: 1.How should I set up the barriers to increase the difficulty of game while allowing the players to win the game with pleasure? 
                  2.How should I decorate the environment and images of the characters to make game feel vivid with good visual experience? 
